@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "MSR4DbZw7YI=",
+  "dgSpecHash": "k/RfLhw8G7E=",
   "success": true,
-  "projectFilePath": "D:\\programs\\github\\telemetryanalyzer\\TelemetryAnalyzer.Tests\\TelemetryAnalyzer.Tests.csproj",
+  "projectFilePath": "D:\\programs\\GitHub\\TelemetryAnalyzer\\TelemetryAnalyzer.Tests\\TelemetryAnalyzer.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Vlad\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\Vlad\\.nuget\\packages\\harfbuzzsharp\\8.3.1.1\\harfbuzzsharp.8.3.1.1.nupkg.sha512",
