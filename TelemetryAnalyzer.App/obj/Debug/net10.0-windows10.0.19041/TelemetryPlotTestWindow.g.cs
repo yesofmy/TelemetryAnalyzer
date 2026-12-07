@@ -220,7 +220,7 @@ namespace TelemetryAnalyzer.App {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/TelemetryAnalyzer.App;V1.0.0.0;component/telemetryplottestwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/TelemetryAnalyzer.App;component/telemetryplottestwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\TelemetryPlotTestWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

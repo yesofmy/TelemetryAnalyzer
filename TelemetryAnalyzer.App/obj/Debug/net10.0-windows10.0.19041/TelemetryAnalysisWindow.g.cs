@@ -219,7 +219,7 @@ namespace TelemetryAnalyzer.App {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/TelemetryAnalyzer.App;V1.0.0.0;component/telemetryanalysiswindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/TelemetryAnalyzer.App;component/telemetryanalysiswindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\TelemetryAnalysisWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

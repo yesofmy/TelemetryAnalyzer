@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TelemetryAnalyzer.App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85736ad99c99a04867f2f6fa37f4d051f3afbea9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+465b619088f0ce04dba74ce4f8449f6300366e47")]
 [assembly: System.Reflection.AssemblyProductAttribute("TelemetryAnalyzer.App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TelemetryAnalyzer.App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
